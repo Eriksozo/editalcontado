@@ -1,0 +1,4 @@
+# Enquanto a pagina tem campos por preencher, ela fica fora dos buscadores.
+# Apagar este arquivo quando for publicar de verdade.
+User-agent: *
+Disallow: /
